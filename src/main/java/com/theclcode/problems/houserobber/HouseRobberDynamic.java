@@ -34,7 +34,7 @@ public class HouseRobberDynamic {
 
         if(houses.length > 1) {
             dp[1] = Math.max(dp[0], houses[1]);
-            for(int i = 2; i < dp.length; i++) {a
+            for(int i = 2; i < dp.length; i++) {
                 dp[i] = Math.max(dp[i - 1], dp[i - 2] + houses[i]);
             }
         }
