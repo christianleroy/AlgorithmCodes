@@ -3,7 +3,7 @@ package com.theclcode.linkedlist.easy;
 // https://leetcode.com/problems/reverse-linked-list/submissions/1488751712/
 public class ReverseLinkedList {
 
-    public static void main(String[] args) {
+    static void main() {
         ListNode node = new ListNode(1);
         ListNode node2 = new ListNode(2);
         ListNode node3 = new ListNode(3);
@@ -15,48 +15,35 @@ public class ReverseLinkedList {
         ListNode trav = node;
 
         while(trav != null) {
-            System.out.println(trav.val);
+            System.out.print(trav.val);
             trav = trav.next;
         }
 
+        System.out.println();
         ListNode rev = reverseList(node);
 
         while(rev != null) {
-            System.out.println(rev.val);
+            System.out.print(rev.val);
             rev = rev.next;
         }
     }
 
-    public static ListNode reverseList(ListNode head) {
+    private static ListNode reverseList(ListNode head) {
+        ListNode prev=  null;
+        ListNode curr = head;
 
-        if(head == null || head.next == null) {
-            return head;
+        while(curr != null) {
+            ListNode temp = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = temp;
         }
-
-        ListNode prev;
-        ListNode node = head;
-        ListNode next = head.next;
-
-        while(next != null) {
-            prev = node;
-            node = next;
-
-            if(prev == head) {
-                prev.next = null;
-            }
-            next = node.next;
-            node.next = prev;
-        }
-        return node;
+        return prev;
     }
 
-
-
-    public static class ListNode {
+    private static class ListNode {
         int val;
         ListNode next;
-        ListNode() {
-        }
 
         ListNode(int val) {
             this.val = val;
