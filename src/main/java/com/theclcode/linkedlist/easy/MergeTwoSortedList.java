@@ -3,7 +3,7 @@ package com.theclcode.linkedlist.easy;
 //https://leetcode.com/problems/merge-two-sorted-lists
 public class MergeTwoSortedList {
 
-    public static void main(String[] args) {
+    static void main() {
         ListNode list1 = new ListNode(1);
         ListNode list2 = new ListNode(2);
         ListNode list3 = new ListNode(3);
@@ -47,20 +47,11 @@ public class MergeTwoSortedList {
 
         return head.next;
     }
-    public static class ListNode {
+    private static class ListNode {
         int val;
         ListNode next;
-
-        ListNode() {
-        }
-
         ListNode(int val) {
             this.val = val;
-        }
-
-        ListNode(int val, ListNode next) {
-            this.val = val;
-            this.next = next;
         }
     }
 
