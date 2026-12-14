@@ -23,7 +23,7 @@ public class MergeTwoSortedList {
 
     }
 
-    public static ListNode mergeTwoLists(ListNode list1, ListNode list2) {
+    private static ListNode mergeTwoLists(ListNode list1, ListNode list2) {
 
         ListNode head = new ListNode(0);
         ListNode node = head;
