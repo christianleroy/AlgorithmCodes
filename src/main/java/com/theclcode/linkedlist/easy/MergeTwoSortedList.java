@@ -23,48 +23,35 @@ public class MergeTwoSortedList {
 
     }
 
-    public static ListNode mergeTwoLists(ListNode node1, ListNode node2) {
+    private static ListNode mergeTwoLists(ListNode list1, ListNode list2) {
 
-        ListNode curr = null;
-        ListNode head = null;
+        ListNode head = new ListNode(0);
+        ListNode node = head;
 
-        while(node1 != null || node2 != null) {
-            if(node2 == null || (node1 != null && node1.val <= node2.val)) {
-                if(curr == null) {
-                    head = curr = node1;
-                } else {
-                    curr.next = node1;
-                    curr = node1;
-                }
-                node1 = node1.next;
+        while(list1 != null && list2 != null) {
+            if(list1.val <= list2.val) {
+                node.next = list1;
+                list1 = list1.next;
             } else {
-                if(curr == null) {
-                    head = curr = node2;
-                } else {
-                    curr.next = node2;
-                    curr = node2;
-                }
-                node2 = node2.next;
+                node.next = list2;
+                list2 = list2.next;
             }
-            curr.next = null;
+            node = node.next;
         }
 
-        return head;
+        if(list1 != null) {
+            node.next = list1;
+        } else {
+            node.next = list2;
+        }
+
+        return head.next;
     }
-    public static class ListNode {
+    private static class ListNode {
         int val;
         ListNode next;
-
-        ListNode() {
-        }
-
         ListNode(int val) {
             this.val = val;
-        }
-
-        ListNode(int val, ListNode next) {
-            this.val = val;
-            this.next = next;
         }
     }
 
