@@ -3,7 +3,7 @@ package com.theclcode.graph.easy;
 //
 public class MergeTwoBinaryTrees {
 
-    public static void main(String[] args) {
+    static void main() {
         TreeNode tree1 = new TreeNode(1);
         tree1.left = new TreeNode(4);
         tree1.right = new TreeNode(5);

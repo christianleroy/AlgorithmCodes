@@ -3,7 +3,7 @@ package com.theclcode.smallproblems.stringtonumber;
 public class StringToNumber {
 
 
-    public static void main(String[] args) {
+    static void main() {
         String num = "101251235";
         stringToNumberNew(num);
         stringToNumberOld(num);

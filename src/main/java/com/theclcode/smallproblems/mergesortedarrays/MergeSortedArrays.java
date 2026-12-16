@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 public class MergeSortedArrays {
 
-    public static void main(String[] args) {
+    static void main() {
         //[1,2,3,0,0,0], m = 3, nums2 = [2,5,6], n = 3
         int[] nums1 = {1, 2, 3, 0, 0, 0};
         int[] nums2 = {2, 5, 6};

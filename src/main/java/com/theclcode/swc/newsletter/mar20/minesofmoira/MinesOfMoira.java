@@ -18,7 +18,7 @@ public class MinesOfMoira {
         purchasedAll = false;
     }
 
-    public static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
         int tc = sc.nextInt();
         for(int i=0; i<tc; i++){

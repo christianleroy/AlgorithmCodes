@@ -58,7 +58,7 @@ public class RollingHash {
         return letter*powers[order];
     }
 
-    public static void main(String[] args) {
+    static void main() {
         new RollingHash().run();
     }
 }

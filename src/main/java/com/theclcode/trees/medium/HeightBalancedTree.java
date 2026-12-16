@@ -2,7 +2,7 @@ package com.theclcode.trees.medium;
 
 // https://leetcode.com/problems/balanced-binary-tree/description/
 public class HeightBalancedTree {
-    public static void main(String[] args) {
+    static void main() {
         TreeNode[] nodes = new TreeNode[5];
         for(int i = 1; i < nodes.length; i ++) {
             nodes[i-1] = new TreeNode(i);

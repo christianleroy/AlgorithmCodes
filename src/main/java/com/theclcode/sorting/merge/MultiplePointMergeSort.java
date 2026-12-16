@@ -3,7 +3,7 @@ package com.theclcode.sorting.merge;
 import java.util.Arrays;
 
 public class MultiplePointMergeSort {
-    public static void main(String[] args) {
+    static void main() {
         int[][] inputArray ={{1,5},{1,2,},{0,6},{3,5},{3,1},{4,1},{3,0}};
         mergeSort(inputArray, 0, inputArray.length-1);
         for(int i=0; i<inputArray.length; i++){

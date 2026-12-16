@@ -3,7 +3,7 @@ package com.theclcode.array.medium;
 // https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/
 public class MaximumPointsFromCards {
 
-    public static void main(String[] args) {
+    static void main() {
 
         int[][] arr = {
                 {11, 49, 100, 20, 86, 29, 72}, // 232

@@ -2,7 +2,7 @@ package com.theclcode.linkedlist.easy;
 
 public class MiddleOfLinkedList {
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] arr = {
                 {1}, // 1
                 {1, 2}, // 2

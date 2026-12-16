@@ -10,7 +10,7 @@ public class TimeOutExceedSolution {
     static int youngestNinja;
     final int MID_AGE = 1_000_000_000;
 
-    public static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
         int testCases = sc.nextInt();
 

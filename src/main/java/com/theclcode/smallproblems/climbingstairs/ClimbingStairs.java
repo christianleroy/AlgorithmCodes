@@ -6,7 +6,7 @@ import java.util.Arrays;
 public class ClimbingStairs {
     private int[] table;
 
-    public static void main(String[] args) {
+    static void main() {
         // Output refers to the nth value in the Fibonacci sequence if it starts with 1, 2, 3.. instead of 0, 1, 1, 2...
         printFiboRecursive();
         System.out.println();

@@ -4,7 +4,7 @@ import java.util.*;
 
 public class BreadthFirstSearch {
 
-    public static void main(String[] args) {
+    static void main() {
 
         Node[] nodes = new Node[10];
 

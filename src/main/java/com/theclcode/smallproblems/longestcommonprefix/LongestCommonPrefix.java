@@ -3,7 +3,7 @@ package com.theclcode.smallproblems.longestcommonprefix;
 public class LongestCommonPrefix {
 
     //Can be improved so that the trie will only accommodate prefixes that are present in the 1st string
-    public static void main(String[] args) {
+    static void main() {
         String[][] words = {
                 {""}, //
                 {"a", "b", ""}, //

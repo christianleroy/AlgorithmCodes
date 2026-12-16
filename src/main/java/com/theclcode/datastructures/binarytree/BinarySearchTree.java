@@ -2,7 +2,7 @@ package com.theclcode.datastructures.binarytree;
 
 public class BinarySearchTree {
 
-    public static void main(String[] args) {
+    static void main() {
         new BinarySearchTree().run();
     }
 

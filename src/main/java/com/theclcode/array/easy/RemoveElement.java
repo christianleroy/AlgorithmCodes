@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 // https://leetcode.com/problems/remove-element/description/
 public class RemoveElement {
-    public static void main(String[] args) {
+    static void main() {
         int[] arr = {0,1,2,2,3,0,4,2};
         System.out.println(removeElement(arr, 2));
         System.out.println(Arrays.toString(arr));

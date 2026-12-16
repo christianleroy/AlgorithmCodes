@@ -559,7 +559,7 @@ public class WindowExplorer {
         }
     }
 
-    public static void main(String[] args) throws IOException {
+    static void main() throws IOException {
         sc = new Scanner(System.in);
 
         int T = sc.nextInt();

@@ -2,7 +2,7 @@ package com.theclcode.datastructures.linkedlist;
 
 public class DoublyLinkedList<E> {
 
-    public static void main(String[] args) {
+    static void main() {
         DoublyLinkedList<String> linkedList = new DoublyLinkedList<>();
         System.out.println(linkedList.isEmpty());
         linkedList.add("a");

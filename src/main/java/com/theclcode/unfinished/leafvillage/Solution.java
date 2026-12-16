@@ -9,7 +9,7 @@ public class Solution {
     static int ninjaIndex =1;
     static Ninja[] ninjas = new Ninja[100];
 
-    public static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
         int testCases = sc.nextInt();
         for(int t=1; t<=testCases; t++){

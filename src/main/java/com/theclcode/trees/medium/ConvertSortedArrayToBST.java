@@ -4,7 +4,7 @@ package com.theclcode.trees.medium;
 // https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/
 public class ConvertSortedArrayToBST {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] nums = {-10, -3, 0, 5, 9};
         TreeNode node = sortedArrayToBST(nums);
         System.out.println(node.val);

@@ -3,7 +3,7 @@ package com.theclcode.problems.repeatedstring;
 //linked lists
 public class RepeatedString {
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println(repeatedString("abcac", 10));
         System.out.println(repeatedString("aba", 10));
         System.out.println(repeatedString("a", 1000000000000l));

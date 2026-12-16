@@ -2,7 +2,7 @@ package com.theclcode.string.easy.addstrings;
 
 public class AddStrings {
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println(new AddStrings().addStrings("121", "111"));
         System.out.println(new AddStrings().addStrings("9", "111"));
         System.out.println(new AddStrings().addStrings("9234", "111"));

@@ -1,7 +1,7 @@
 package com.theclcode.recursion;
 
 public class StringReverse {
-    public static void main(String[] args){
+    static void main(){
         char[] arr = "o come o come emmanuel".toCharArray();
         reverse(arr,0, arr.length-1);
         System.out.println(new String(arr));

@@ -8,7 +8,7 @@ import java.util.Set;
 // https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/
 public class MinimumDeletionsToMakeCharacterFrequenciesUnique {
 
-    public static void main(String[] args) {
+    static void main() {
         String[] strings = {
                 "ceabaacb", // 2
                 "abbccc", // 0

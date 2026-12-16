@@ -124,7 +124,7 @@ public class Nature {
     /***************** END OF USER SOLUTION *****************/
 
 
-    public static void main(String[] args) throws Exception {
+    static void main() throws Exception {
         int numcases;
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
         // BufferedReader br = new BufferedReader(new FileReader("input.txt"));

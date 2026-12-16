@@ -58,7 +58,7 @@ public class Numbers {
         return validNumbers;
     }
 
-    public static void main(String[] args) {
+    static void main() {
         new Numbers().run();
     }
 }

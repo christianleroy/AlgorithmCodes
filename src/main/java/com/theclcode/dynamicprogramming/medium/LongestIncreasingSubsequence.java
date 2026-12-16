@@ -3,7 +3,7 @@ package com.theclcode.dynamicprogramming.medium;
 // https://leetcode.com/problems/longest-increasing-subsequence/description/
 public class LongestIncreasingSubsequence {
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] arrs = {
                 {10, 9, 2, 5, 3, 7, 101, 18}
                 ,

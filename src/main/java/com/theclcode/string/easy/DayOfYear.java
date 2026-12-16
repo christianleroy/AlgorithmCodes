@@ -3,7 +3,7 @@ package com.theclcode.string.easy;
 // https://leetcode.com/problems/day-of-the-year/
 public class DayOfYear {
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println(dayOfYear("2019-02-10"));
     }
 

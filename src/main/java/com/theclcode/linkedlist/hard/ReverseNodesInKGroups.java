@@ -3,7 +3,7 @@ package com.theclcode.linkedlist.hard;
 //https://leetcode.com/problems/reverse-nodes-in-k-group/description/
 public class ReverseNodesInKGroups {
 
-    public static void main(String[] args) {
+    static void main() {
         ListNode[] arr = new ListNode[5];
         for (int i = 0; i < arr.length; i++) {
             arr[i] = new ListNode(i + 1);

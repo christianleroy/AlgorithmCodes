@@ -477,7 +477,7 @@ public class MultiUserFile {
 
 	static Scanner sc;
 
-	public static void main(String[] args) {
+	static void main() {
 		sc = new Scanner(System.in);
 		int T;
 		T = sc.nextInt();

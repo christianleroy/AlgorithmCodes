@@ -7,7 +7,7 @@ import java.util.List;
 // https://leetcode.com/problems/insert-interval/description/
 public class InsertIntervals {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] newInterval = new int[]{2, 5};
         int[][] intervals = new int[][]{{1, 3}, {6, 9}};
         int[][] res = insert(intervals, newInterval);

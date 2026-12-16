@@ -3,7 +3,7 @@ package com.theclcode.graph.easy;
 // https://leetcode.com/problems/flood-fill/
 public class FloodFill {
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] dim = {
                 {0, 0, 0},
                 {0, 1, 1}

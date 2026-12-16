@@ -6,7 +6,7 @@ import java.util.*;
 //https://www.hackerrank.com/challenges/climbing-the-leaderboard/problem
 public class ClimbingTheLeaderboard {
 
-    public static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
         int leaders = sc.nextInt();
 

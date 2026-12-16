@@ -13,7 +13,7 @@ public class RatAttack {
     private LinkedList maxKilledList;
     private static final int N = 1025;
 
-    public static void main(String[] args) {
+    static void main() {
         new RatAttack().run();
     }
 

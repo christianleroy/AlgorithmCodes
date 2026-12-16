@@ -5,7 +5,7 @@ import java.util.Arrays;
 // https://leetcode.com/problems/squares-of-a-sorted-array/
 public class SquaresOfSortedArray {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] nums = {-7, -3, 2, 3, 11};
         System.out.println(Arrays.toString(sortedSquares(nums)));
 

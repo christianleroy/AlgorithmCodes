@@ -122,7 +122,7 @@ public class HashTable<K, V> {
         }
     }
 
-    public static void main(String[] args) {
+    static void main() {
         HashTable<String, String> mgaWords = new HashTable<>(10);
         mgaWords.put(null, "Null World");
         System.out.println(mgaWords.get(null));

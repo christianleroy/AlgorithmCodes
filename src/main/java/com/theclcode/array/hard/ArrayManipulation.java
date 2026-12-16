@@ -22,7 +22,7 @@ public class ArrayManipulation {
         return max;
     }
 
-    public static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
 
         int n = sc.nextInt(); // The length of the range

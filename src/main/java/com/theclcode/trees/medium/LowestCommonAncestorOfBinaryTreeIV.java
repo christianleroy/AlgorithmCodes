@@ -7,7 +7,7 @@ import java.util.Set;
 public class LowestCommonAncestorOfBinaryTreeIV {
     static TreeNode lca;
 
-    public static void main(String[] args) {
+    static void main() {
 
         TreeNode[] nodes = new TreeNode[6];
 

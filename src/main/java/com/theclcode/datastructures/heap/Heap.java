@@ -5,7 +5,7 @@ import java.util.Arrays;
 //Max
 public class Heap {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] newArr = {15, 13, 1, 2, 5, 13, 12, 10, 9, 7, 9, 8, 4, 4, 3, 2, 0, 1, 7, -32, 32, -1, 4, 5, 9,
                 10, 12, -12, -12, -11, 40, 100, 109, -23, 41, 55, -2, 102, 110, 20, 200, 350, 200, -200};
         for (int i = 0; i < newArr.length; i++) {

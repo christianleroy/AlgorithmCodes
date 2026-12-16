@@ -6,7 +6,7 @@ import java.util.Set;
 // Smallest positive integer not in given array
 public class SmallestInteger {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] nums = {1, 3, 6, 1, 4, 1, 5, 7};
         System.out.println(solution(nums));
     }

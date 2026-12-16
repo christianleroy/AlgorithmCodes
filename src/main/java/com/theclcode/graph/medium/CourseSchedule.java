@@ -4,7 +4,7 @@ import java.util.*;
 
 public class CourseSchedule {
 
-    public static void main(String[] args) {
+    static void main() {
 
         int[][] courses = {
                 {1, 7},

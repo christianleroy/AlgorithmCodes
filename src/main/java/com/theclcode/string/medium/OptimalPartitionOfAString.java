@@ -6,7 +6,7 @@ import java.util.Set;
 // https://leetcode.com/problems/optimal-partition-of-string/description/?envType=study-plan-v2&envId=amazon-spring-23-high-frequency
 public class OptimalPartitionOfAString {
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println(partitionString("abacaba"));
     }
 

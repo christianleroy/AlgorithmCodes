@@ -2,7 +2,7 @@ package com.theclcode.datastructures.linkedlist;
 
 public class SortedWordLinkedListWithDelimeter {
 
-    public static void main(String[] args) {
+    static void main() {
         LinkedList linkedList = new LinkedList();
         linkedList.add(mstrcpy(new char[6], "abc".toCharArray()));
         linkedList.add(mstrcpy(new char[6], "aa".toCharArray()));

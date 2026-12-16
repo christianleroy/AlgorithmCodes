@@ -2,7 +2,7 @@ package com.theclcode.window.medium;
 
 //https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/submissions/
 public class MinimumSwapsToGroupAllOnesTogether {
-    public static void main(String[] args) {
+    static void main() {
         int[][] _data =
                 {
                         {1,0,1,0,1,0,0,1,1,0,1},

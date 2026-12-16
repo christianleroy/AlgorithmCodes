@@ -3,7 +3,7 @@ package com.theclcode.graph.medium;
 //https://leetcode.com/problems/max-area-of-island/
 public class MaxAreaOfIsland {
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] grid = new int[][]{
                 {0, 0, 0, 0},
                 {0, 0, 0, 1},

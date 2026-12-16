@@ -6,7 +6,7 @@ public class CircularPrinter {
     // ABCD - would take 4 seconds, A moving to B, B to C, C to D. All right moves. Total 3 seconds.
     // AZGB - would take 13 seconds. A to Z is 1 (will turn left), Z to G would be 7 (right movement), G to B (5, left)
 
-    public static void main(String[] args) {
+    static void main() {
         String[] words = {"AZGB", "ABCD", "AGHZD"};
         for(String word : words) {
             System.out.println(getTime(word));

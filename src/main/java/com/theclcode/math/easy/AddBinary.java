@@ -3,7 +3,7 @@ package com.theclcode.math.easy;
 //https://leetcode.com/problems/add-binary/description/
 public class AddBinary {
 
-    public static void main(String[] args) {
+    static void main() {
         String a = "0101";
         String b = "1101";
         System.out.println(addBinary(a,b));

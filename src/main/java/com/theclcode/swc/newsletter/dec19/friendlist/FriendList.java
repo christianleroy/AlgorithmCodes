@@ -251,7 +251,7 @@ class FriendList {
 		}
 	}
 	
-	public static void main(String[] args) throws Exception
+	static void main() throws Exception
 	{
 		int TC;
 

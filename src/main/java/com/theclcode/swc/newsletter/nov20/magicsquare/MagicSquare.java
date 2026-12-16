@@ -9,7 +9,7 @@ public class MagicSquare {
     private char[] word = new char[10_000];
     private int length;
 
-    public static void main(String[] args) {
+    static void main() {
         new MagicSquare().run();
     }
 

@@ -2,7 +2,7 @@ package com.theclcode.problems.longestpalindromicsubstring;
 
 public class LongestPalindromicSubstring {
 
-    public static void main(String[] args) {
+    static void main() {
         String s = "abbaxxxxx";
         boolean[][] dp = new boolean[s.length()][s.length()];
 

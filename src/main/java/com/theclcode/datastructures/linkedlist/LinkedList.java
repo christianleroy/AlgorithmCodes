@@ -7,7 +7,7 @@ public class LinkedList<E> {
     private Node<E> head;
     private Node<E> tail;
 
-    public static void main(String[] args) {
+    static void main() {
         LinkedList<String> linkedList = new LinkedList<>();
 
         linkedList.add("hey");

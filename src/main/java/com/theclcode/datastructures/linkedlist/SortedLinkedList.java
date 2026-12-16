@@ -2,7 +2,7 @@ package com.theclcode.datastructures.linkedlist;
 
 public class SortedLinkedList {
 
-    public static void main(String[] args) {
+    static void main() {
         LinkedList linkedList = new LinkedList();
         linkedList.add(5);
         linkedList.add(1);

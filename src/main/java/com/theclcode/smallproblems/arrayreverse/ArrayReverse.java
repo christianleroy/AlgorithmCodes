@@ -3,7 +3,7 @@ package com.theclcode.smallproblems.arrayreverse;
 import java.util.Arrays;
 
 public class ArrayReverse {
-    public static void main(String[] args) {
+    static void main() {
 
         Integer[] arr = {10, 20, 30, 40, 50, 60};
 

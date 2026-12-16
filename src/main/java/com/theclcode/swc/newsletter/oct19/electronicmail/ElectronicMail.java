@@ -335,7 +335,7 @@ public class ElectronicMail {
 		return answer;
 	}
 
-	public static void main(String[] args) throws Exception
+	static void main() throws Exception
 	{
 		br = new BufferedReader(new InputStreamReader(System.in));
 		int T, Mark;

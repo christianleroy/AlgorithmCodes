@@ -3,7 +3,7 @@ package com.theclcode.string.medium;
 // https://leetcode.com/problems/zigzag-conversion/
 public class ZigzagConversion {
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println(convert("PAYPALISHIRING", 4));
     }
 

@@ -134,7 +134,7 @@ public class BinarySearchTreeComparator<E> {
         }
     }
 
-    public static void main(String[] args) {
+    static void main() {
         BinarySearchTreeComparator<Integer> bst = new BinarySearchTreeComparator<>(Integer::compare);
         bst.insert(100);
         bst.insert(90);

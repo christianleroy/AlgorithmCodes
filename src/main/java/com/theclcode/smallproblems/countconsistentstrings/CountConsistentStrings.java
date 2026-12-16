@@ -2,7 +2,7 @@ package com.theclcode.smallproblems.countconsistentstrings;
 
 public class CountConsistentStrings {
 
-    public static void main(String[] args) {
+    static void main() {
         String allowed = "abc";
         String[] words = {"a", "b", "c", "ab", "abc", "acd"};
         System.out.println(countConsistentStrings(allowed, words));

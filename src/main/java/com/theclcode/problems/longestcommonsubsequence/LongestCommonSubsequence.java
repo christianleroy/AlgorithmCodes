@@ -2,7 +2,7 @@ package com.theclcode.problems.longestcommonsubsequence;
 
 public class LongestCommonSubsequence {
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println(longestCommonSubsequence("bsbininm", "jmjkbkjkv"));
         System.out.println(longestCommonSubsequence("bb", "b"));
     }

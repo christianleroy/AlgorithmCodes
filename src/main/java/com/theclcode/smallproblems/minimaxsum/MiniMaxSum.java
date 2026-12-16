@@ -24,7 +24,7 @@ public class MiniMaxSum {
 
     private static final Scanner scanner = new Scanner(System.in);
 
-    public static void main(String[] args) {
+    static void main() {
         int[] arr = new int[5];
 
         String[] arrItems = scanner.nextLine().split(" ");

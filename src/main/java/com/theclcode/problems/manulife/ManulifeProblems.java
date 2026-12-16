@@ -22,7 +22,7 @@ public class ManulifeProblems {
         1. Call API and return the list of usernames that have higher submission count than the given threshold.
      */
 
-    public static void main(String[] args) throws IOException {
+    static void main() throws IOException {
         getUsernames(10);
     }
 

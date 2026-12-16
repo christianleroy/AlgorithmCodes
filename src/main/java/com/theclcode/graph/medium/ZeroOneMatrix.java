@@ -6,7 +6,7 @@ import java.util.Queue;
 
 public class ZeroOneMatrix {
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] mat = {
                 {0, 0, 0},
                 {0, 1, 0},

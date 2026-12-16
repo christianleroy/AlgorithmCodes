@@ -12,7 +12,7 @@ public class Solution {
     public static int treesCombinationStackMarker;
     public static int maxTrees;
 
-    public static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
         int testCasers = sc.nextInt();
         for(int i=1; i<=testCasers; i++){

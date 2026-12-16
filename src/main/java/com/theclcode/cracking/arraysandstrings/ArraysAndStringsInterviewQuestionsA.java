@@ -2,7 +2,7 @@ package com.theclcode.cracking.arraysandstrings;
 
 public class ArraysAndStringsInterviewQuestionsA {
 
-    public static void main(String[] args) {
+    static void main() {
 //        isUnique();
 //        checkPermutation();
 //        isPermutationPalindrome();

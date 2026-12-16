@@ -3,7 +3,7 @@ package com.theclcode.problems.editdistance;
 //Levenshtein Distance
 public class EditDistance {
 
-    public static void main(String[] args) {
+    static void main() {
 
         String[][] words = {
                 {"ros", "horse"},

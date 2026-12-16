@@ -3,7 +3,7 @@ package com.theclcode.bitoperations.binaryaddition;
 // AKA Sum of Two Array in Leetcode
 public class BinaryAddition {
 
-    public static void main(String[] args) {
+    static void main() {
         int a = -5;
         int b = -5;
         int c;

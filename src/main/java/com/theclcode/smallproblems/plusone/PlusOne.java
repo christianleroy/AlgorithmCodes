@@ -5,7 +5,7 @@ import java.util.Arrays;
 // https://leetcode.com/problems/plus-one/
 public class PlusOne {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] nums = {9, 9, 9, 9, 9};
         System.out.println(Arrays.toString(plusOne(nums)));
     }

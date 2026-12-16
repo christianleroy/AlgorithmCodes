@@ -3,7 +3,7 @@ package com.theclcode.smallproblems.counthillsandvalleys;
 // https://leetcode.com/problems/count-hills-and-valleys-in-an-array/
 public class CountHillsAndValleys {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] nums = {6,6,5,5,4,1};
         System.out.println(countHillValley(nums));
     }

@@ -1,7 +1,7 @@
 package com.theclcode.datastructures.linkedlist;
 
 public class CommonLinkedListOperations {
-    public static void main(String[] args) {
+    static void main() {
 
         Node[] arr = new Node[15];
 

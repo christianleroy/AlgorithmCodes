@@ -5,7 +5,7 @@ import java.util.List;
 
 public class TreeHeight {
 
-    public static void main(String[] args) {
+    static void main() {
 
         Node[] nodes = new Node[12];
 

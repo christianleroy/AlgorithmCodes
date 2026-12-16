@@ -23,7 +23,7 @@ public class RabinFingerprint {
         }
     }
 
-    public static void main(String[] args) {
+    static void main() {
         RabinFingerprint rabinFingerprint = new RabinFingerprint(52, 12);
         String[] mgaWords = new String[]{"Sana all", "sana mall", "sana Halls", "Halls sana", "pt", "0123456789AB"};
         Arrays.stream(mgaWords).forEach(

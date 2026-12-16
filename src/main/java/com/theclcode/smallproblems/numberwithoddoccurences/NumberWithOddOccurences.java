@@ -4,7 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class NumberWithOddOccurences {
-    public static void main(String[] args) {
+    static void main() {
         int[] input = { 9, 3, 9, 3, 9, 7, 9 }; // 0, 1, 0, 0, 2, 5, 0
         Map<Integer, Integer> contents = new HashMap<>();
         for (int i : input) {

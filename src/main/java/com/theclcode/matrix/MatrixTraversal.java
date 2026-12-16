@@ -5,7 +5,7 @@ public class MatrixTraversal {
     private static int[] dx = {0, 1, 0, -1};
     private static int[] dy = {1, 0, -1, 0};
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] matrix = {
                 {1,2,3,4},
                 {5,6,7,8},

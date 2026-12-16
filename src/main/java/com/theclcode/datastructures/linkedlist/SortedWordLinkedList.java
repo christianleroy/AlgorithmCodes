@@ -5,7 +5,7 @@ import java.util.List;
 
 public class SortedWordLinkedList {
 
-    public static void main(String[] args) {
+    static void main() {
 
         LinkedList<Word> words = new LinkedList<>();
         words.add(new Word("abc".toCharArray()));

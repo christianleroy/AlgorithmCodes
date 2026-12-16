@@ -7,7 +7,7 @@ import java.util.List;
 // https://leetcode.com/problems/merge-intervals/description/
 public class MergeInterval {
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] intervals = {{1,3},{2,6},{8,10},{15,18}};
 
         int[][] res = new MergeInterval().merge(intervals);

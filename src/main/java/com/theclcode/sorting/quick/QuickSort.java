@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 public class QuickSort {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] arr = {15, 13, 1, 2, 5, 13, 12, 10, 9, 7, 9, 8, 4, 4, 3, 2, 0, 1, 7, -32, 32, -1, 4, 5, 9,
                 10, 12, -12, -12, -11, 40, 100, 109, -23, 41, 55, -2, 102, 110, 20, 200, 350, 200, -200, 4, 3, 2, 1, 301, 19, 18, 45, 366, 66, 66, -20, -19};
         System.out.println(Arrays.toString(arr));

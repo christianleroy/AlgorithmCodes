@@ -7,7 +7,7 @@ import java.util.Map;
 //https://leetcode.com/problems/two-sum/description/
 public class TwoSum {
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println(Arrays.toString(twoSum(new int[]{3,2,4}, 6)));
         System.out.println(Arrays.toString(twoSum(new int[]{2,7,11,15}, 9)));
         System.out.println(Arrays.toString(twoSum(new int[]{3,3}, 6)));

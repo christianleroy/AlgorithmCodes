@@ -4,7 +4,7 @@ package com.theclcode.array.medium;
 // https://leetcode.com/problems/rotate-image/description/
 public class RotateImage {
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] matrix = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
         printMatrix(matrix);
         transpose(matrix);
@@ -45,6 +45,7 @@ public class RotateImage {
             }
             System.out.println();
         }
+        System.out.println();
     }
 
 }

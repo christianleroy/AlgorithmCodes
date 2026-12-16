@@ -291,7 +291,7 @@ class CellCombination {
 
 	static BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 
-	public static void main(String[] args) throws Exception {
+	static void main() throws Exception {
 		int T;
 		T = Integer.parseInt(br.readLine());
 

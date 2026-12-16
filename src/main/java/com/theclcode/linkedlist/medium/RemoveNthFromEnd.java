@@ -3,7 +3,7 @@ package com.theclcode.linkedlist.medium;
 //https://leetcode.com/problems/remove-nth-node-from-end-of-list/
 public class RemoveNthFromEnd {
 
-    public static void main(String[] args) {
+    static void main() {
         ListNode root = new ListNode(1);
         ListNode node = root;
         for (int i = 2; i <= 4; i++) {

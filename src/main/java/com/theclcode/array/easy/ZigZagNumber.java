@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 public class ZigZagNumber {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] numbers = new int[]{1, 2, 1};
         int[] arr = solution(numbers);
         System.out.println(Arrays.toString(arr));

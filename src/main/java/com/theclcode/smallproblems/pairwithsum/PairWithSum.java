@@ -6,7 +6,7 @@ import java.util.Set;
 
 public class PairWithSum {
 
-    public static void main(String[] args) {
+    static void main() {
 
         int[] numbers = {1, 2, 9, 7, 6, 22, 11, 7, 9, 10};
         int toFind = 9;

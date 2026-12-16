@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 public class MoveZeroes {
 
-    public static void main(String[] args) {
+    static void main() {
 
         int[][] arrs = {
                 {0, 1},

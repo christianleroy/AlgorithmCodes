@@ -5,7 +5,7 @@ import java.util.Map;
 
 public class LengthOfLongestSubstring {
 
-    public static void main(String[] args) {
+    static void main() {
         String a = "abcdacb";
         System.out.println(lengthOfLongestSubstring(a));
     }

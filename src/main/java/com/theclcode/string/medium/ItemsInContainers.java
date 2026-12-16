@@ -9,7 +9,7 @@ public class ItemsInContainers {
 
     // Items in Containers
     // Count the * enclosed in | given the start and end indices
-    public static void main(String[] args) {
+    static void main() {
         String s = "|***|**|****";
         System.out.println(compartmentCounterDp(s, Arrays.asList(5, 1, 1, 1), Arrays.asList(7, 5, 8, 7)));
     }

@@ -2,7 +2,7 @@ package com.theclcode.recursion;
 
 public class FactorialFibonacci {
 
-    public static void main(String[] args) {
+    static void main() {
         for (int i = 0; i <= 29; i++) {
             System.out.format("%s : %s, %s\n", i, fibLong(i), fib(i));
         }

@@ -2,7 +2,7 @@ package com.theclcode.searching.binarysearch;
 
 public class SearchInsertPosition {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] nums = {1, 2, 3, 4, 5};
 
         for(int i = 0; i <= 4; i++) {

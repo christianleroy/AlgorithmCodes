@@ -7,7 +7,7 @@ public class TowersOfHanoi {
     LinkedList towerB = new LinkedList('B');
     LinkedList towerC = new LinkedList('C');
 
-    public static void main(String[] args) {
+    static void main() {
         new TowersOfHanoi().run();
     }
 

@@ -2,7 +2,7 @@ package com.theclcode.string.easy.characterreplacement;
 
 public class CharacterReplacement {
 
-    public static void main(String[] args) {
+    static void main() {
         String string = "KRSCDCSONAJNHLBMDQGIFCPEKPOHQIHLTDIQGEKLRLCQNBOHNDQGHJPNDQPERNFSSSRDEQLFPCCCARFMDLHADJADAGNNSBNCJQOF";
 //        int res = characterReplacement(string, 1);
         int res = characterReplacement(string, 4);

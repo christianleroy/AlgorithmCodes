@@ -7,7 +7,7 @@ import java.util.List;
 // https://leetcode.com/problems/3sum/description/
 public class ThreeSum {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] nums = {-1,0,1,2,-1,-4};
 //        int[] nums = {0,0,0,0};
         System.out.println(threeSum(nums));

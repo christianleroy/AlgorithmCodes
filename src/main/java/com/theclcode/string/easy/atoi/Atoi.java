@@ -2,7 +2,7 @@ package com.theclcode.string.easy.atoi;
 
 public class Atoi {
 
-    public static void main(String[] args) {
+    static void main() {
         String[] strings = {
                 "12412412312412341231231", //max int
                 "-12312249851123123", //min int

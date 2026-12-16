@@ -246,7 +246,7 @@ public class Solution {
         }
     }
 
-    public static void main(String[] args) {
+    static void main() {
         int T, ANS, tc;
 
         sc = new Scanner(System.in);

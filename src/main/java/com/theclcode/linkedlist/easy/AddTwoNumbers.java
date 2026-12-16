@@ -3,7 +3,7 @@ package com.theclcode.linkedlist.easy;
 // Numbers are processed in reverse. So 911 + 21 would actually be 119 + 12
 public class AddTwoNumbers {
 
-    public static void main(String[] args) {
+    static void main() {
         ListNode l1 = new ListNode(9);
         ListNode root1 = l1;
         l1.next = new ListNode(1);

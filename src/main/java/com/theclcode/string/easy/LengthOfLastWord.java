@@ -2,7 +2,7 @@ package com.theclcode.string.easy;
 
 public class LengthOfLastWord {
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println(lengthOfLastWord("   fly me   to   the moon  "));
     }
 

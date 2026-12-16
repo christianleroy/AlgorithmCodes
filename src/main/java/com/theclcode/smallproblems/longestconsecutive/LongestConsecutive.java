@@ -6,7 +6,7 @@ import java.util.Set;
 
 public class LongestConsecutive {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] arr = {100, 4, 100, 200, 1, 3, 2};
         System.out.println(longestConsecutive(arr));
 

@@ -455,7 +455,7 @@ class MultipleFile {
         return Ans;
     }
 
-    public static void main(String[] args) throws Exception {
+    static void main() throws Exception {
         // System.setIn(new java.io.FileInputStream("res/sample_input.txt"));
         br = new BufferedReader(new InputStreamReader(System.in));
 

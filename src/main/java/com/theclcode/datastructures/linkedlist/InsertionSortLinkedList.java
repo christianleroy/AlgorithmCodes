@@ -2,7 +2,7 @@ package com.theclcode.datastructures.linkedlist;
 
 public class InsertionSortLinkedList {
 
-    public static void main(String[] args) {
+    static void main() {
         Node[] arr = new Node[3];
 
         arr[0] = new Node(4);

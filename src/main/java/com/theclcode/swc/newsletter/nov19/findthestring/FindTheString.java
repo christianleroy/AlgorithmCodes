@@ -209,7 +209,7 @@ class FindTheString {
 		return (mSeed >> 16) & 0x7FFF;
 	}
 
-	public static void main(String[] args) throws Exception {
+	static void main() throws Exception {
 		sc = new Scanner(System.in);
 
 		int T = sc.nextInt();

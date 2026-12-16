@@ -2,7 +2,7 @@ package com.theclcode.smallproblems.reverseinteger;
 
 public class ReverseInteger {
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println(reverse(-2147483648));
         System.out.println(reverse(100002));
         System.out.println(reverse(483648));

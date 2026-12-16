@@ -6,7 +6,7 @@ public class HouseRobberBacktracking {
     private int max = 0;
     private int current = 0;
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] houses = {
                 {1, 2, 3, 1},
                 {2, 7, 9, 3, 1},

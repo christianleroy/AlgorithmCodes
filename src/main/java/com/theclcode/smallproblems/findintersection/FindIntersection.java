@@ -4,7 +4,7 @@ package com.theclcode.smallproblems.findintersection;
 // https://coderbyte.com/results/christianleroydev:Find%20Intersection:Java
 public class FindIntersection {
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println(findIntersection(new String[]{"1, 2, 3, 4, 5, 8", "1, 3, 5, 6, 8"}));
     }
 

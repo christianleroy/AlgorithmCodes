@@ -2,7 +2,7 @@ package com.theclcode.smallproblems.romannumeralstointeger;
 
 public class RomanNumeralsToInteger {
 
-    public static void main(String[] args) {
+    static void main() {
         String ri = "MCMXCIV";
         System.out.println(romanToInt(ri));
     }

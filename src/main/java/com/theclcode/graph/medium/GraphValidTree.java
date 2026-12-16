@@ -5,7 +5,7 @@ import java.util.*;
 // https://leetcode.com/problems/graph-valid-tree/description/?envType=problem-list-v2&envId=oizxjoit
 public class GraphValidTree {
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] edges = {{0,1},{0,2},{0,3},{1,4}};
         System.out.println(validTree(5, edges));
     }

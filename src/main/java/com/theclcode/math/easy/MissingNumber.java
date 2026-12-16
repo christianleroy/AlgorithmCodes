@@ -4,7 +4,7 @@ package com.theclcode.math.easy;
 
 public class MissingNumber {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] nums = {5, 1, 2, 6, 7, 9, 8, 0, 4};
         System.out.println(missingNumber(nums));
     }

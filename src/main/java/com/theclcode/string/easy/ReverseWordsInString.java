@@ -3,7 +3,7 @@ package com.theclcode.string.easy;
 // https://leetcode.com/problems/reverse-words-in-a-string-iii/
 public class ReverseWordsInString {
 
-    public static void main(String[] args) {
+    static void main() {
         String s = "Let's abc";
         System.out.println(reverseWords(s));
     }

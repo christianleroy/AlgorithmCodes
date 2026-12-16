@@ -4,7 +4,7 @@ package com.theclcode.searching.binarysearch;
 public class FirstBadVersion {
     static int firstMin = 15;
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println(firstBadVersion(30));
     }
 

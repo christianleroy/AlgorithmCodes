@@ -6,7 +6,7 @@ import java.util.List;
 
 public class SumOfRootToLeafBinaryNumbers {
 
-    public static void main(String[] args) {
+    static void main() {
 
 
         TreeNode root = new TreeNode(1);

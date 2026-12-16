@@ -2,7 +2,7 @@ package com.theclcode.datastructures.unionfind;
 
 public class UnionFindWithHeight {
 
-    public static void main(String[] args) {
+    static void main() {
         Node<Integer> node1 = new Node<>(1);
         Node<Integer> node2 = new Node<>(2);
         Node<Integer> node3 = new Node<>(3);

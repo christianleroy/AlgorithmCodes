@@ -5,7 +5,7 @@ import java.util.List;
 
 public class SpiralMatrix {
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] matrix = new int[4][4];
 
 

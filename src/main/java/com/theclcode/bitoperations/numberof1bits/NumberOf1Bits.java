@@ -2,7 +2,7 @@ package com.theclcode.bitoperations.numberof1bits;
 
 public class NumberOf1Bits {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] input = {5, 1, 16, 20, 101};
 
         for(int i : input) {

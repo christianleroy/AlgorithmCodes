@@ -5,7 +5,7 @@ import java.util.Queue;
 
 public class PopulateNextRightPointers {
 
-    public static void main(String[] args) {
+    static void main() {
 
         Node node = new Node(1);
         Node root = node;

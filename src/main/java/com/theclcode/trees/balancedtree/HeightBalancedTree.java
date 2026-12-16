@@ -42,7 +42,7 @@ public class HeightBalancedTree {
         }
     }
 
-    public static void main(String[] args) {
+    static void main() {
         Node one = new Node(1);
         Node two = new Node(2);
         Node three = new Node(3);

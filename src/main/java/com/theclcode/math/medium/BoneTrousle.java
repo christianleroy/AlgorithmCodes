@@ -8,7 +8,7 @@ import java.util.List;
 // 30 points out of 50, imperfect but not timeout. Don't know what's lacking tbh.
 public class BoneTrousle {
 
-    public static void main(String[] args) {
+    static void main() {
         for(int i = 1; i <= 100; i++) {
             System.out.println(bonetrousle(i, 100, 7) + " Target : " + i);
         }

@@ -3,7 +3,7 @@ package com.theclcode.searching.binarysearch;
 public class BinarySearch {
     public static final String LOG_FORMAT = "Item %s is found at index %s\n";
 
-    public static void main(String[] args) {
+    static void main() {
         int[] arr = {1, 2, 3, 4, 5, 7, 8, 9, 11, 17, 32, 34, 50, 51, 99, 109, 119, 200, 203, 245};
 
         for (int i = 0; i < arr.length; i++) {

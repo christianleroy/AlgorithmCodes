@@ -2,7 +2,7 @@ package com.theclcode.datastructures.linkedlist;
 
 public class ReversibleLinkedList {
 
-    public static void main(String[] args) {
+    static void main() {
         LinkedList<Integer> linkedList = new LinkedList<>();
         linkedList.reverse();
         linkedList.print();

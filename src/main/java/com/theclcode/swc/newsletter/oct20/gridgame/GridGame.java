@@ -9,7 +9,7 @@ public class GridGame {
     private boolean[] cols;
     private int N;
 
-    public static void main(String[] args) {
+    static void main() {
         new GridGame().run();
     }
 

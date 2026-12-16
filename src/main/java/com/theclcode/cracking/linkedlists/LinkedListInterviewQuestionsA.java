@@ -6,7 +6,7 @@ import java.util.Set;
 
 public class LinkedListInterviewQuestionsA {
 
-    public static void main(String[] args) {
+    static void main() {
 //        removeDuplicate();
 //        kthElement();
 //        deleteMiddleNode();

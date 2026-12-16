@@ -4,7 +4,7 @@ import java.io.IOException;
 
 public class BinaryGap {
 
-    public static void main(String[] args) throws IOException {
+    static void main() throws IOException {
         int[] input = {1, 5, 4, 2, 9, 1041, 32}; // 0, 1, 0, 0, 2, 5, 0
 
         for (int i : input) {

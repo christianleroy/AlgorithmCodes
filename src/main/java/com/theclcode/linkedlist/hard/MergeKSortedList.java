@@ -7,7 +7,7 @@ import java.util.List;
 
 public class MergeKSortedList {
 
-    public static void main(String[] args) {
+    static void main() {
         ListNode node1 = new ListNode(1);
         ListNode node2 = new ListNode(1);
         ListNode node3 = new ListNode(4);

@@ -9,7 +9,7 @@ public class Solution {
     static int[] supply;
     static int[] modelCount;
 
-    public static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
         int testCases = sc.nextInt();
         for(int tc=1; tc<=testCases; tc++){

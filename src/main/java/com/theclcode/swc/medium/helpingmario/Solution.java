@@ -10,7 +10,7 @@ public class Solution {
     static boolean topRowOpen;
     static int max;
 
-    public static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
         int testCases = sc.nextInt();
         for(int i=1; i<=testCases; i++){

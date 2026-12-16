@@ -2,7 +2,7 @@ package com.theclcode.datastructures.unionfind;
 
 public class UnionFind {
 
-    public static void main(String[] args) {
+    static void main() {
         Node node1 = new Node(1);
         Node node2 = new Node(2);
         Node node3 = new Node(3);

@@ -5,7 +5,7 @@ import java.util.Arrays;
 // https://leetcode.com/problems/coin-change/description/
 public class CoinChange {
 
-    public static void main(String[] args) {
+    static void main() {
         int amount = 27;
         int[] coins = {5,2,7};
         Arrays.sort(coins);

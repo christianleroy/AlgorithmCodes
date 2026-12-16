@@ -2,7 +2,7 @@ package com.theclcode.datastructures;
 
 public class Trie {
 
-    public static void main(String[] args) {
+    static void main() {
         Node<String> trie = new Node<>();
         trie.put("christian".toCharArray(), "Castillo");
         trie.put("ch".toCharArray(), "bachelor");

@@ -2,7 +2,7 @@ package com.theclcode.datastructures.linkedlist;
 
 public class StackQueueLinkedList<E> {
 
-    public static void main(String[] args) {
+    static void main() {
 
         StackQueueLinkedList<Integer> linkedList = new StackQueueLinkedList<>();
 

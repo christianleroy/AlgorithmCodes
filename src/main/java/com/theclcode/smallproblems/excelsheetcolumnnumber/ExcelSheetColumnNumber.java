@@ -3,7 +3,7 @@ package com.theclcode.smallproblems.excelsheetcolumnnumber;
 // https://leetcode.com/problems/excel-sheet-column-number/
 public class ExcelSheetColumnNumber {
 
-    public static void main(String[] args) {
+    static void main() {
         String columnTitle = "AAA";
         System.out.println(titleToNumber(columnTitle));
     }

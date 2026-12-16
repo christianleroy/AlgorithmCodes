@@ -3,7 +3,7 @@ package com.theclcode.string.medium;
 //https://leetcode.com/problems/permutation-in-string/
 public class PermutationInString {
     
-    public static void main(String[] args) {
+    static void main() {
         String s1 = "xa";
         String s2 = "ayxxyayx";
         System.out.println(checkInclusion(s1, s2));

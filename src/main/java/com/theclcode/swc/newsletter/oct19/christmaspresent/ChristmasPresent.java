@@ -200,7 +200,7 @@ public class ChristmasPresent {
         return okay && callcount <= limit && check() && N > 0;
     }
 
-    public static void main(String[] args) throws Exception {
+    static void main() throws Exception {
         int TC;
 
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));

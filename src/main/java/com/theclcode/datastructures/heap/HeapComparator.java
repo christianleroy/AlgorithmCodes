@@ -7,7 +7,7 @@ import java.util.function.ToIntFunction;
 
 public class HeapComparator<E> {
 
-    public static void main(String[] args) {
+    static void main() {
 
         HeapComparator<Integer> heap = new HeapComparator<>(200, Comparator.comparingInt(e -> e));
 

@@ -2,7 +2,7 @@ package com.theclcode.smallproblems.stringpalindromechecker;
 
 public class StringPalindromeChecker {
 
-    public static void main(String[] args) {
+    static void main() {
 
         String[] palindromes = {"abba", "abbba", "abcd", "absba",
                 "abssba", "abca", "abxaa", "a",

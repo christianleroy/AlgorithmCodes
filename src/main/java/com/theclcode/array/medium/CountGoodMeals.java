@@ -7,7 +7,7 @@ import java.util.Map;
 // https://leetcode.com/problems/count-good-meals/
 public class CountGoodMeals {
 
-    public static void main(String[] args) {
+    static void main() {
         int[][] deliciousness = {
                 {1, 1, 3},
                 {1, 1, 1, 1, 1, 3, 3},

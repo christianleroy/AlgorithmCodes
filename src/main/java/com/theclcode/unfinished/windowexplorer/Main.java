@@ -177,7 +177,7 @@ public class Main {
 		}
 	}
 
-	public static void main(String[] args) {
+	static void main() {
 		sc = new Scanner(System.in);
 
 		int T = sc.nextInt();

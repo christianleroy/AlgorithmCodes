@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class Solution {
 
-    public static void main(String[] args){
+    static void main(){
         Scanner sc = new Scanner(System.in);
         int testCases = sc.nextInt();
 

@@ -2,7 +2,7 @@ package com.theclcode.problems.rodcutting;
 
 public class RodCutting {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] prices = new int[]{0, 2, 3, 5};
         int length = 3;
         System.out.println(cutRod(prices, length));

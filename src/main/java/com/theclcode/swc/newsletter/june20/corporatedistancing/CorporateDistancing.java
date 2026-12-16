@@ -9,7 +9,7 @@ public class CorporateDistancing {
     private int[][] available;
     private boolean[][] grid;
 
-    public static void main(String[] args) {
+    static void main() {
         CorporateDistancing corporateDistancing = new CorporateDistancing();
         corporateDistancing.run();
     }

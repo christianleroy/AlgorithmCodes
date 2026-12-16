@@ -3,7 +3,7 @@ package com.theclcode.smallproblems.longestpalindrome;
 //https://leetcode.com/problems/longest-palindrome/
 public class LongestPalindrome {
 
-    public static void main(String[] args) {
+    static void main() {
         String s = "abcdba";
         System.out.println(longestPalindrome(s));
     }

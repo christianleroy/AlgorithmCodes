@@ -3,7 +3,7 @@ package com.theclcode.linkedlist.medium;
 // https://leetcode.com/problems/swap-nodes-in-pairs/submissions/
 public class SwapNodesInPairs {
 
-    public static void main(String[] args) {
+    static void main() {
         ListNode head = new ListNode(1);
         ListNode node = head;
         node.next = new ListNode(2);

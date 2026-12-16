@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class PalindromeNumber {
 
-    public static void main(String[] args) {
+    static void main() {
 
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter a number: ");

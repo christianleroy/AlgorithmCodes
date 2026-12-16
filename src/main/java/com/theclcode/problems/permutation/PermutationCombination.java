@@ -4,7 +4,7 @@ public class PermutationCombination {
     static char[] stack;
     static int stackMarker=0;
 
-    public static void main(String[] args){
+    static void main(){
         char[] arr = "abcde".toCharArray();
 //        permute(arr, 0, arr.length-1);
         init(arr);

@@ -5,7 +5,7 @@ import java.util.*;
 // https://leetcode.com/problems/clone-graph/description/?envType=problem-list-v2&envId=oizxjoit
 public class CloneGraph {
 
-    public static void main(String[] args) {
+    static void main() {
         Node[] nodes = new Node[4];
         for(int i = 1; i <= nodes.length; i++) {
             nodes[i-1] = new Node(i);

@@ -5,7 +5,7 @@ import java.util.*;
 //https://leetcode.com/problems/top-k-frequent-elements/description/
 public class TopKFrequentElements {
 
-    public static void main(String[] args) {
+    static void main() {
         int[] arr = {5,2,5,3,5,3,1,1,3};
         System.out.println(Arrays.toString(topKFrequent(arr, 2)));
     }

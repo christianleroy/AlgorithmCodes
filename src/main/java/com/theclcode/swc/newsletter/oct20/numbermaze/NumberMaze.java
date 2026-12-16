@@ -9,7 +9,7 @@ public class NumberMaze {
     private int N;
     private int M;
 
-    public static void main(String[] args) {
+    static void main() {
         new NumberMaze().run();
     }
 

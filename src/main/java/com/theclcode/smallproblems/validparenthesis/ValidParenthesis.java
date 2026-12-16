@@ -2,7 +2,7 @@ package com.theclcode.smallproblems.validparenthesis;
 
 public class ValidParenthesis {
 
-    public static void main(String[] args) {
+    static void main() {
         String[] strings = {"{}()[]", "({}{})", "[{]}", "[]({{}})[]", "(){}[]{"}; //true true false true false
         for (String string : strings) {
             boolean test = isValid(string);

@@ -97,7 +97,7 @@ public class FileSystem {
         System.out.println();
     }
 
-    public static void main(String[] args) {
+    static void main() {
         new FileSystem().run();
     }
 

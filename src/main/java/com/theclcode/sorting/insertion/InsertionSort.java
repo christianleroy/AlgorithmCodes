@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 public class InsertionSort {
 
-    public static void main(String[] args){
+    static void main(){
         int[] arr = {15,13,1,2,5,13,12,10,9,7,9,8,4,4,3,2,0,1,7,-32, 32,-1, 4, 5,9, 10, 12, -12, -12, -11, 40};
         insertionSort(arr);
         System.out.println(Arrays.toString(arr));
