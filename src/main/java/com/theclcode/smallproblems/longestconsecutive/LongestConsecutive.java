@@ -18,18 +18,14 @@ public class LongestConsecutive {
         }
         int best = 0;
         for(int i : set) {
-            if(set.contains(i - 1)) {
-                continue;
+            if(!set.contains(i - 1)) {
+                int curr = 1;
+                while(set.contains(i + curr)) {
+                    curr++;
+                }
+                best = Math.max(best, curr);
             }
-            int curr = 1;
-            int copy = i;
-            while(set.contains(copy + 1)) {
-                curr++;
-                copy++;
-            }
-            best = Math.max(best, curr);
         }
         return best;
-
     }
 }
