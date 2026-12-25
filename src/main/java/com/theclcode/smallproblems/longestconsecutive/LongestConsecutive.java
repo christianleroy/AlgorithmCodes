@@ -1,6 +1,5 @@
 package com.theclcode.smallproblems.longestconsecutive;
 
-import java.util.Arrays;
 import java.util.HashSet;
 import java.util.Set;
 
@@ -13,23 +12,24 @@ public class LongestConsecutive {
     }
 
     public static int longestConsecutive(int[] nums) {
-
-        Set<Integer> set = Arrays.stream(nums).collect(HashSet::new, Set::add, Set::addAll);
-        int max = 0;
-        for (int i : nums) {
-            if (set.contains(i - 1)) {
+        Set<Integer> set = new HashSet<>();
+        for(int i : nums) {
+            set.add(i);
+        }
+        int best = 0;
+        for(int i : set) {
+            if(set.contains(i - 1)) {
                 continue;
             }
             int curr = 1;
-            while (set.contains(i + 1)) {
-                i += 1;
+            int copy = i;
+            while(set.contains(copy + 1)) {
                 curr++;
+                copy++;
             }
-            if (curr > max) {
-                max = curr;
-            }
+            best = Math.max(best, curr);
         }
-        return max;
+        return best;
 
     }
 }
